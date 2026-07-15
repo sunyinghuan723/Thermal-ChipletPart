@@ -1,0 +1,6 @@
+[submodule "ChipletPart"]
+	path = ChipletPart
+	url = https://github.com/sunyinghuan723/ChipletPart_new.git
+[submodule "DeepOHeat"]
+	path = DeepOHeat
+	url = https://github.com/sunyinghuan723/DeepOHeat_new.git

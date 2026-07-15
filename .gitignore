@@ -1,0 +1,19 @@
+# Public overview allowlist. Everything local is ignored unless explicitly
+# listed below. ChipletPart and DeepOHeat must be staged as gitlinks/submodules,
+# never as copied directory contents.
+/*
+
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/THIRD_PARTY_NOTICES.md
+
+!/docs/
+/docs/*
+!/docs/REPRODUCIBILITY.md
+!/docs/ENVIRONMENT.md
+!/docs/RESULTS.md
+!/docs/paper-results.csv
+
+!/ChipletPart/
+!/DeepOHeat/
